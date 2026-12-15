@@ -45,3 +45,4 @@ ul.pubs a:hover{text-decoration:underline}
 .talks img{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
 @media (hover:hover){.talks figure:hover img{transform:translateY(-4px)}}
 }
+.links{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;font:.82rem/1.4 var(--mono);margin:1rem 0 0}
