@@ -24,7 +24,7 @@ ul.pubs{list-style:none;padding:0}
 ul.pubs li{margin:0;padding:.8rem 0;border-bottom:1px dashed var(--line)}
 ul.pubs li:last-child{border-bottom:0}
 .meta{display:block;font:.82rem/1.5 var(--mono);color:var(--muted);margin-top:.15rem}
-.talks{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin:1rem 0 0;padding:0;list-style:none}
+.talks{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin:1rem 0 0;padding:0;list-style:none}
 .talks figure{margin:0}
 .talks img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--card)}
 .talks figcaption{font:.78rem/1.4 var(--mono);color:var(--muted);margin-top:.4rem}
