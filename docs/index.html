@@ -7,35 +7,20 @@
 <meta name="description" content="PhD research by Dennis M. Junger (HTW Berlin, OVGU Magdeburg) on integrating green coding into IT service management: energy measurement across code, CI/CD and runtime, governed through ITIL 4 and ISO/IEC 20000.">
 <meta name="author" content="Dennis M. Junger">
 <link rel="canonical" href="https://green-itsm.de/">
-<style>
-:root{--fg:#1c1c1c;--muted:#5a5a5a;--bg:#fff;--accent:#2e7d4f;--line:#e2e2e2}
-@media (prefers-color-scheme:dark){:root{--fg:#e6e6e6;--muted:#a0a0a0;--bg:#141414;--accent:#6cc08f;--line:#2c2c2c}}
-*{box-sizing:border-box}
-body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
-main{max-width:46rem;margin:0 auto;padding:3rem 1.25rem 4rem}
-h1{font-size:1.9rem;line-height:1.25;margin:0 0 .5rem}
-h2{font-size:1.15rem;margin:2.5rem 0 .75rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
-h3{font-size:1rem;margin:1.5rem 0 .5rem;color:var(--muted)}
-p,li{margin:.4rem 0}
-a{color:var(--accent);text-underline-offset:2px}
-.byline{color:var(--muted);margin:0}
-ul.pubs{list-style:none;padding:0}
-ul.pubs li{margin:.9rem 0}
-.meta{color:var(--muted);font-size:.92rem}
-footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 
 <header>
+<p class="mark"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9 4 16l7 7M21 9l7 7-7 7"/><path d="M13 22c0-7 3-11 8-12-1 6-3 10-8 12Z" fill="currentColor" fill-opacity=".25"/></svg>green-itsm.de</p>
 <h1>Green ITSM – Integrating Green Coding into IT Service Management</h1>
 <p class="byline"><strong>Dennis M. Junger</strong> · Environmental Informatics, HTW Berlin · Cooperative doctorate, Otto-von-Guericke University Magdeburg and HTW Berlin</p>
 </header>
 
 <section>
 <h2>About</h2>
-<p>IT service management governs how software is changed, released and operated, yet it does not yet govern how much energy that software consumes. Green coding research offers validated techniques to measure and reduce software energy use, but these remain developer-level practices without an organisational anchor.</p>
+<p class="lead">IT service management governs how software is changed, released and operated, yet it does not yet govern how much energy that software consumes. Green coding research offers validated techniques to measure and reduce software energy use, but these remain developer-level practices without an organisational anchor.</p>
 <p>This research connects both streams: it treats software energy efficiency as a manageable service attribute, alongside availability, capacity and security, within ITIL&nbsp;4 and ISO/IEC&nbsp;20000-based service management systems.</p>
 </section>
 
@@ -48,6 +33,24 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 <li>Method: Design Science Research, with expert interviews at IT service providers</li>
 </ul>
 <!-- Definition "Green Coding in ITSM": insert after preprint DOI -->
+</section>
+
+<section>
+<h2>Talks</h2>
+<ul class="talks">
+<li><figure><img src="img/talk-greenio-london-2026.webp" width="640" height="800" loading="lazy" decoding="async" alt="Dennis M. Junger speaking at Green IO London 2026"><figcaption>Green IO London · 2026</figcaption></figure></li>
+<li><figure><img src="img/talk-enviroinfo-lodz-2026.webp" width="640" height="800" loading="lazy" decoding="async" alt="Dennis M. Junger presenting a map of green coding training offers in Europe at EnviroInfo 2026 in Łódź"><figcaption>EnviroInfo Łódź · 2026</figcaption></figure></li>
+<li><figure><img src="img/talk-enviroinfo-potsdam-2025.webp" width="320" height="400" loading="lazy" decoding="async" alt="Dennis M. Junger presenting green coding research at EnviroInfo 2025 in Potsdam"><figcaption>EnviroInfo Potsdam · 2025</figcaption></figure></li>
+</ul>
+</section>
+
+<section>
+<h2>Blue Angel for software</h2>
+<div class="callout">
+<p>The German ecolabel Blue Angel for resource- and energy-efficient software products (DE-UZ&nbsp;215) was the first ecolabel for software. It defines measurement-based requirements for energy and hardware use, together with criteria for user autonomy such as open data formats and long-term updatability.</p>
+<p>For this research, the label is a reference point: it turns software energy measurement into verifiable product requirements, which is the step IT service management needs to treat energy efficiency as an auditable service attribute.</p>
+<span class="meta"><a href="https://produktinfo.blauer-engel.de/uploads/criteriafile/en/171/DE-UZ%20215-202406-en-Criteria-V4.pdf">DE-UZ 215 award criteria (2024 edition, PDF)</a> · <a href="https://www.umweltbundesamt.de/en/publikationen/umweltzeichen-blauer-engel-fuer-ressourcen-0">Umweltbundesamt background report</a></span>
+</div>
 </section>
 
 <section>
@@ -128,7 +131,9 @@ footer{color:var(--muted);font-size:.85rem;margin-top:3rem;border-top:1px solid 
 </section>
 
 <footer>
-<p>Static page, no cookies, no tracking, no JavaScript. · <a href="impressum.html">Impressum &amp; Datenschutz</a></p>
+<p>No cookies, no tracking, no external resources. <span id="weight"></span></p>
+<p><a href="impressum.html">Impressum &amp; Datenschutz</a></p>
+<script>addEventListener("load",()=>{let b=0;for(const e of performance.getEntries())b+=e.transferSize||0;if(b)weight.textContent="This visit transferred "+(b/1024).toFixed(1)+" kB."})</script>
 </footer>
 
 </main>
