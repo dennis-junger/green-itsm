@@ -24,17 +24,21 @@ ul.pubs{list-style:none;padding:0}
 ul.pubs li{margin:0;padding:.8rem 0;border-bottom:1px dashed var(--line)}
 ul.pubs li:last-child{border-bottom:0}
 .meta{display:block;font:.82rem/1.5 var(--mono);color:var(--muted);margin-top:.15rem}
-.talks{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin:1rem 0 0;padding:0;list-style:none}
+.talks{display:flex;gap:.9rem;margin:1rem 0 0;padding:.3rem 0 .8rem;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.talks li{flex:0 0 clamp(10.5rem,40vw,13.5rem);scroll-snap-align:start}
+.slider-nav{display:flex;justify-content:flex-end;gap:.5rem;margin-top:-2.6rem;margin-bottom:.2rem}
+.slider-nav[hidden]{display:none}
+.slider-nav button{width:2.75rem;height:2.75rem;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--fg);font:1.1rem/1 var(--sans);cursor:pointer}
+.slider-nav button:hover{border-color:var(--accent);color:var(--accent)}
 .talks figure{margin:0}
 .talks img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--card)}
 .talks figcaption{font:.78rem/1.4 var(--mono);color:var(--muted);margin-top:.4rem}
-@media (max-width:34rem){.talks{grid-template-columns:1fr 1fr}}
 .callout{background:var(--card);border-left:3px solid var(--accent-2);border-radius:0 6px 6px 0;padding:1rem 1.25rem;margin:1rem 0}
 .callout p{margin:.35rem 0}
 .callout .meta{margin-top:.6rem}
 footer{font:.8rem/1.6 var(--mono);color:var(--muted);margin-top:4rem;border-top:1px solid var(--line);padding-top:1rem}
 footer p{margin:.2rem 0}
-@media print{.talks,.skip{display:none}body{background:#fff;color:#000}ul.pubs a::after{content:" <" attr(href) ">";font:.75rem var(--mono);word-break:break-all}}
+@media print{.talks,.skip,.slider-nav{display:none}body{background:#fff;color:#000}ul.pubs a::after{content:" <" attr(href) ">";font:.75rem var(--mono);word-break:break-all}}
 ul.pubs a{text-decoration:none;font-weight:500}
 ul.pubs a:hover{text-decoration:underline}
 ::selection{background:var(--accent);color:var(--bg)}
@@ -42,6 +46,7 @@ ul.pubs a:hover{text-decoration:underline}
 .skip:focus{top:1rem}
 @media (prefers-reduced-motion:no-preference){
 @view-transition{navigation:auto}
+.talks{scroll-behavior:smooth}
 .talks img{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
 @media (hover:hover){.talks figure:hover img{transform:translateY(-4px)}}
 }

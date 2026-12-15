@@ -68,12 +68,14 @@
 
 <section>
 <h2>Talks</h2>
-<ul class="talks">
+<div class="slider-nav" hidden><button type="button" aria-label="Previous photos" data-dir="-1">←</button><button type="button" aria-label="Next photos" data-dir="1">→</button></div>
+<ul class="talks" id="talks" tabindex="0" aria-label="Talk photos, scroll horizontally">
 <li><figure><img src="img/talk-greenio-london-2026.webp" width="640" height="800" loading="lazy" decoding="async" alt="Dennis M. Junger presenting the Green Coding Roadmap at Green IO London 2026"><figcaption>Green IO London<br>2026</figcaption></figure></li>
 <li><figure><img src="img/talk-enviroinfo-lodz-2026.webp" width="640" height="800" loading="lazy" decoding="async" alt="Dennis M. Junger presenting a map of green coding training offers in Europe at EnviroInfo 2026 in Łódź"><figcaption>EnviroInfo Łódź<br>2026</figcaption></figure></li>
 <li><figure><img src="img/talk-greens-rio-2026.webp" width="640" height="800" loading="lazy" decoding="async" alt="Dennis M. Junger presenting &quot;Embedding Green Coding into Management Frameworks&quot; at GREENS '26, ICSE 2026 in Rio de Janeiro"><figcaption>GREENS @ ICSE Rio<br>2026</figcaption></figure></li>
 <li><figure><img src="img/talk-enviroinfo-potsdam-2025.webp" width="320" height="400" loading="lazy" decoding="async" alt="Dennis M. Junger presenting green coding research at EnviroInfo 2025 in Potsdam"><figcaption>EnviroInfo Potsdam<br>2025</figcaption></figure></li>
 </ul>
+<script>{const t=talks,n=t.previousElementSibling;n.hidden=false;n.onclick=e=>{const d=e.target.dataset.dir;if(d)t.scrollBy({left:d*t.clientWidth*.8})}}</script>
 </section>
 
 <section>
